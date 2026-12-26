@@ -1,0 +1,41 @@
+{
+  "name": "@crafter/estela",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source olfactory affinity map and minimum-stops physical perfume store route planner.",
+  "packageManager": "bun@1.3.14",
+  "scripts": {
+    "dev": "next dev --port 3033",
+    "build": "next build",
+    "start": "next start --port 3033",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "gen:schema": "bun scripts/gen-schema.ts",
+    "validate": "bun scripts/validate-data.ts",
+    "validate:collection": "bun scripts/validate-data.ts --collection",
+    "check:pii": "bun scripts/check-pii.ts",
+    "check:contrast": "bun scripts/check-contrast.ts",
+    "bench:solver": "bun scripts/bench-solver.ts"
+  },
+  "dependencies": {
+    "lucide-react": "0.544.0",
+    "maplibre-gl": "^5.2.0",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.14",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/bun": "1.3.14",
+    "@types/node": "22.19.9",
+    "@types/react": "19.2.13",
+    "@types/react-dom": "19.2.3",
+    "postcss": "8.5.25",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.7.3"
+  }
+}

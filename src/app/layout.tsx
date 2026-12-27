@@ -75,7 +75,7 @@ export default function RootLayout({
       className={`${instrumentSerif.variable} ${geist.variable} ${geistMono.variable}`}
     >
       <head>
-        {/* biome-ignore lint/security/noDangerouslySetInnerHtml: single inline theme bootstrap, no user input */}
+        {/* the inline theme bootstrap runs before hydration and takes no user input */}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>

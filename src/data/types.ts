@@ -37,8 +37,7 @@ export type ResolvedTheme = "light" | "dark";
 export type AffinityBucket = "muy-alta" | "alta" | "media" | "baja";
 
 export type OriginSelection =
-  | { kind: "preset"; id: string }
-  | { kind: "geo"; lat: number; lon: number };
+  { kind: "preset"; id: string } | { kind: "geo"; lat: number; lon: number };
 
 export interface SweetSpotEllipse {
   cx: number;

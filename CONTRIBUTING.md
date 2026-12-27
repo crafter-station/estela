@@ -9,7 +9,7 @@ bun install
 bun dev        # http://localhost:3033
 ```
 
-Requisitos: Bun 1.3+, Node 22+. Usa Bun para scripts y Biome para lint y formato. No se aceptan PRs con `package-lock.json`, configuraciones de ESLint o Prettier, ni dependencias que solo existan para evitar un archivo de datos.
+Requisitos: Bun 1.5+, Node 22+. Usa Bun para scripts, tests, lint y formato (`bun lint`, `bun fmt`, `bun check`, `bun test`). No se aceptan PRs con `package-lock.json`, configuraciones de ESLint, Prettier o Biome, ni dependencias que solo existan para evitar un archivo de datos.
 
 ## Reglas que no se negocian
 
@@ -66,7 +66,7 @@ Sigue `skills/estela/references/research-protocol.md`. En corto:
 
 ## Estilo
 
-- Biome manda: `bunx biome check --write .`
+- `bun lint` y `bun fmt` mandan: `bun run check` deja todo limpio.
 - TypeScript estricto, sin `any` nuevos.
 - Componentes de cliente solo donde haga falta (`"use client"`), Server Components por defecto.
 - HTML de marcadores del mapa solo se construye en `src/components/map/markers/html.ts` y toda cadena pasa por `escapeHtml`.

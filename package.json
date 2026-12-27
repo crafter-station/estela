@@ -3,14 +3,16 @@
   "private": true,
   "version": "0.1.0",
   "description": "Open-source olfactory affinity map and minimum-stops physical perfume store route planner.",
-  "packageManager": "bun@1.3.14",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "next dev --port 3033",
     "build": "next build",
     "start": "next start --port 3033",
-    "lint": "biome check .",
-    "format": "biome format --write .",
-    "typecheck": "tsc --noEmit",
+    "lint": "bun lint",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "check": "bun lint --no-script && bun fmt --no-script --check && bun check --no-script",
+    "typecheck": "bun check --no-script",
     "test": "bun test",
     "gen:schema": "bun scripts/gen-schema.ts",
     "validate": "bun scripts/validate-data.ts",
@@ -28,7 +30,6 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
     "@tailwindcss/postcss": "4.3.3",
     "@types/bun": "1.3.14",
     "@types/node": "22.19.9",

@@ -84,7 +84,7 @@ Cada ciudad vive en un archivo declarativo puro bajo `src/data/cities/<ciudad>.t
 <summary>Estructura del repositorio y comandos de verificación</summary>
 
 ```sh
-bunx biome check .         # lint y formato (Biome)
+bun run check              # lint + formato + TypeScript strict
 bun run typecheck          # TypeScript strict
 bun test                   # 65 tests (elipse, afinidad, Set Cover, precios, rutas, seguridad)
 bun run gen:schema         # genera schema/{catalog,city-pack,collection}.schema.json
